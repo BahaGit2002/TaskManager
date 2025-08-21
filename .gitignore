@@ -15,10 +15,6 @@ __pycache__/
 *.sqlite
 *.sqlite3
 
-# Migrations
-migrations/
-alembic/versions/
-
 # VSCode
 .vscode/
 
