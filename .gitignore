@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.env
+*.venv
+*.egg-info/
+*.egg
+
+# SQLite / DB files
+*.db
+*.sqlite
+*.sqlite3
+
+# Migrations
+migrations/
+alembic/versions/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# MyPy cache
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# pytest
+.cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Docker
+docker-compose.override.yml
+*.env.local
+*.env.*.local
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
